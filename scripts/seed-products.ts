@@ -21,7 +21,7 @@ const CATALOG = [
     category: "Fruit Cubes",
     image: "/images/newPineapple.jpeg",
     description:
-      "Experience the tropical burst of our premium freeze-dried pineapple slices. 100% natural, no added sugar, and retains 98% of its original nutrients. Perfect for snacking, adding to smoothies, or baking.",
+      "Experience the tropical burst of our premium freeze-dried pineapple slices. 100% natural, no added sugar, and freeze-dried to help retain its natural nutrients. Perfect for snacking, adding to smoothies, or baking.",
     price: 149,
     originalPrice: 249,
     rating: 4.9,
